@@ -10,7 +10,7 @@ Everything needed to rebuild this project is in this repo on branch claude/site:
 ## Schedule settings
 - Repo: travisdubridge-ctrl/claims
 - Branch: claude/site (never main)
-- Frequency: weekly (the exact day and time are set in the scheduler, not stored in git)
+- Frequency: every Monday at 12:00 PM (set the timezone in the scheduler; cron form: 0 12 * * 1)
 - Notify the owner (PushNotification) when new settlements are added, something is removed, or the run fails. Stay quiet if nothing changed.
 
 ## Prompt to paste into the scheduler
