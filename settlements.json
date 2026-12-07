@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "kroger-rx",
@@ -125,18 +125,49 @@
       "addedAt": "2026-11-23"
     },
     {
-      "id": "capital-one-arena-venue-fee",
-      "name": "Capital One Arena 3% Venue Fee (Aramark)",
-      "payout": "Pro rata share, no receipt",
-      "who": "Anyone who bought food or drinks from Aramark concessions at Capital One Arena in Washington, DC and paid the 3% venue fee between Oct 1, 2024 and Dec 31, 2025.",
-      "details": "Not verified on official site, check the form. The FAQ says to submit a claim form online or by mail and mentions no proof or ID, but the claim portal was blocked when checked. Deadline is soon.",
-      "deadline": "2026-12-04",
-      "url": "https://www.venuefeesettlement.com/",
+      "id": "7tabz",
+      "name": "7Tabz product settlement",
+      "payout": "$40 with no proof of purchase (retail buyers); $100 automatic for direct website buyers",
+      "who": "U.S. residents who bought 7Tabz products for personal use between Jan 1, 2024 and Oct 23, 2026.",
+      "details": "Retail buyers choose the $40 sworn claim with no receipt, limit one per household. A notice ID and PIN is optional, you can file without a notice. Receipts add up to $85 more.",
+      "deadline": "2027-01-22",
+      "url": "https://www.7tabzsettlement.com/claims_filing.html",
       "direct": false,
       "onlyStates": [],
       "excludeStates": [],
       "stateNote": "",
-      "addedAt": "2026-11-30"
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "chichi-margarita",
+      "name": "Chi-Chi's margarita malt beverages (NY and PA)",
+      "payout": "$4 for the first product plus $1.25 to $2.50 each extra, no receipt needed",
+      "who": "Bought Chi-Chi's malt-based margarita drinks at a retail store in New York or Pennsylvania between March 24, 2021 and Oct 29, 2026.",
+      "details": "Without proof you can claim up to 9 extra small and 5 extra large bottles. One claim per household. Tequila-based Chi-Chi's is not covered.",
+      "deadline": "2027-05-12",
+      "url": "https://maltbeveragemargaritasettlement.com/form/claim",
+      "direct": false,
+      "onlyStates": [
+        "NY",
+        "PA"
+      ],
+      "excludeStates": [],
+      "stateNote": "",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "family-dollar-ftc",
+      "name": "Family Dollar deceptive pricing (FTC)",
+      "payout": "$5 Family Dollar gift card, no proof",
+      "who": "Anyone who bought something at a Family Dollar store in the U.S. between Jan 1, 2023 and Oct 1, 2026.",
+      "details": "Not verified on official site, check the form. Two trackers say no proof and no notice ID are needed, but the official site blocked us. Limit one card per person and four per household, while the fund lasts.",
+      "deadline": "2027-05-31",
+      "url": "https://www.fdpricingsettlement.com/claim",
+      "direct": false,
+      "onlyStates": [],
+      "excludeStates": [],
+      "stateNote": "",
+      "addedAt": "2026-12-07"
     }
   ]
 }
