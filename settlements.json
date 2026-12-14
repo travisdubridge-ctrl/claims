@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "kroger-rx",
@@ -168,6 +168,22 @@
       "excludeStates": [],
       "stateNote": "",
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "bigelow-tea-ny",
+      "name": "Bigelow Tea New York \"Manufactured in the USA\" Settlement",
+      "payout": "Up to $10 with no receipt ($0.50 a box), up to $20 with a receipt",
+      "who": "People who bought Bigelow tea boxes at a New York retail store from Feb. 20, 2020 to Aug. 5, 2021.",
+      "details": "One payment per household. Pick the no proof of purchase option on the form. The Unique ID can be skipped. This is separate from the California Bigelow settlement.",
+      "deadline": "2027-03-29",
+      "url": "https://www.nyteaclassaction.com/claim",
+      "direct": false,
+      "onlyStates": [
+        "NY"
+      ],
+      "excludeStates": [],
+      "stateNote": "",
+      "addedAt": "2026-12-14"
     }
   ]
 }
